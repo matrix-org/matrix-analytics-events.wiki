@@ -53,7 +53,7 @@ In some cases, we may want more expressive power when error reporting e.g. more 
 
 ### Click
 
-We define a single **Click **event which is triggered when users click/tap UI elements that are of interest to us. We will _not_ attempt to perform blanket tracking of element clicks, simply those that are of interest to us when trying to analyse particular flows. 
+We define a single **Click** event which is triggered when users click/tap UI elements that are of interest to us. We will _not_ attempt to perform blanket tracking of element clicks, simply those that are of interest to us when trying to analyse particular flows. 
 
 This event has properties:
 
